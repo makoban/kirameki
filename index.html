@@ -1,9 +1,9 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="ja">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>煌 TIMES - キャラクター紹介</title>
+    <title>辣・TIMES - 繧ｭ繝｣繝ｩ繧ｯ繧ｿ繝ｼ邏ｹ莉・/title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@500;700;800;900&family=Noto+Sans+JP:wght@400;500;700;900&family=Noto+Serif+JP:wght@700;900&display=swap" rel="stylesheet">
@@ -32,7 +32,7 @@
         .particle { position: absolute; border-radius: 50%; animation: float-up infinite linear; opacity: 0.6; mix-blend-mode: screen; }
 
         /* -------------------------------------
-           ヒーローセクション
+           繝偵・繝ｭ繝ｼ繧ｻ繧ｯ繧ｷ繝ｧ繝ｳ
         ------------------------------------- */
         .hero {
             position: relative; width: 100%; min-height: 100vh; display: flex; flex-direction: column; justify-content: center; align-items: center; overflow: hidden; text-align: center; padding: 2rem; z-index: 1; clip-path: polygon(0 0, 100% 0, 100% 95%, 0 100%);
@@ -45,25 +45,25 @@
         .scroll-down { position: absolute; bottom: 60px; left: 50%; transform: translateX(-50%); color: white; font-size: 2rem; animation: bounce 2s infinite; z-index: 2; cursor: pointer; }
 
         /* -------------------------------------
-           NEWS セクション
+           NEWS 繧ｻ繧ｯ繧ｷ繝ｧ繝ｳ
         ------------------------------------- */
         .news-section { padding: 6rem 2rem 4rem; max-width: 1100px; margin: 0 auto; position: relative; z-index: 10; display: flex; flex-direction: column; align-items: center; }
         .news-logo-wrapper {
             width: 100%; max-width: 1000px;
-            /* ゴージャスなステージ背景を活用し、暗く沈めすぎない透過グラデーション */
+            /* 繧ｴ繝ｼ繧ｸ繝｣繧ｹ縺ｪ繧ｹ繝・・繧ｸ閭梧勹繧呈ｴｻ逕ｨ縺励∵囓縺乗ｲ医ａ縺吶℃縺ｪ縺・城℃繧ｰ繝ｩ繝・・繧ｷ繝ｧ繝ｳ */
             background: linear-gradient(145deg, rgba(9, 0, 20, 0.5) 0%, rgba(28, 0, 41, 0.5) 100%), url('./stage_background.png') center/cover no-repeat;
             border-radius: 20px; 
-            /* 安っぽい太枠を廃止し、高級ガラスのような極細の光の反射エッジを適用 */
+            /* 螳峨▲縺ｽ縺・､ｪ譫繧貞ｻ・ｭ｢縺励・ｫ倡ｴ壹ぎ繝ｩ繧ｹ縺ｮ繧医≧縺ｪ讌ｵ邏ｰ縺ｮ蜈峨・蜿榊ｰ・お繝・ず繧帝←逕ｨ */
             border: 1px solid rgba(255, 255, 255, 0.1);
             border-top: 1px solid rgba(255, 255, 255, 0.3);
             border-bottom: 1px solid rgba(0, 0, 0, 0.5);
-            /* 深層のリアリティある影と、うっすらとした内部ハイライト */
+            /* 豺ｱ螻､縺ｮ繝ｪ繧｢繝ｪ繝・ぅ縺ゅｋ蠖ｱ縺ｨ縲√≧縺｣縺吶ｉ縺ｨ縺励◆蜀・Κ繝上う繝ｩ繧､繝・*/
             box-shadow: 
                 0 25px 50px rgba(0,0,0,0.7), 
                 inset 0 2px 20px rgba(255,255,255,0.05);
             display: flex; align-items: center; justify-content: center; margin-bottom: 3rem; overflow: hidden; position: relative;
         }
-        /* 左から右へサッと光の筋が走るプレミアム演出 */
+        /* 蟾ｦ縺九ｉ蜿ｳ縺ｸ繧ｵ繝・→蜈峨・遲九′襍ｰ繧九・繝ｬ繝溘い繝貍泌・ */
         .news-logo-wrapper::before {
             content: ''; position: absolute; top: 0; left: -100%; width: 50%; height: 100%;
             background: linear-gradient(90deg, transparent, rgba(255,255,255,0.15), transparent);
@@ -95,7 +95,7 @@
         .news-text { flex: 1.5; font-size: 1.1rem; line-height: 1.8; color: #444; font-weight: 500; }
 
         /* -------------------------------------
-           MUSIC & MOVIE セクション
+           MUSIC & MOVIE 繧ｻ繧ｯ繧ｷ繝ｧ繝ｳ
         ------------------------------------- */
         .media-section { padding: 4rem 2rem; max-width: 1200px; margin: 0 auto; position: relative; z-index: 10; }
         .media-grid { display: grid; grid-template-columns: 1.2fr 1fr; gap: 3rem; align-items: stretch; }
@@ -110,7 +110,7 @@
         .lyrics-box::-webkit-scrollbar-thumb { background: var(--primary-color); border-radius: 4px; }
 
         /* -------------------------------------
-           ABOUT US セクション
+           ABOUT US 繧ｻ繧ｯ繧ｷ繝ｧ繝ｳ
         ------------------------------------- */
         .about-section { padding: 6rem 2rem; max-width: 1200px; margin: 0 auto; position: relative; z-index: 10; color: white; display: flex; align-items: center; gap: 4rem; }
         .about-image { flex: 1; position: relative; }
@@ -124,46 +124,45 @@
         .about-highlight { font-size: 1.5rem; color: var(--secondary-color); font-weight: 800; margin-top: 2rem; letter-spacing: 2px; }
 
         /* -------------------------------------
-           LINE誘導 案内板セクション (リッチ版)
+           LINE隱伜ｰ・譯亥・譚ｿ繧ｻ繧ｯ繧ｷ繝ｧ繝ｳ (繝ｪ繝・メ迚・
         ------------------------------------- */
         .line-board-section { padding: 2rem; max-width: 1000px; margin: 2rem auto 4rem; position: relative; z-index: 10; }
         /* -------------------------------------
-           LINE案内（リッチバナー）
-        ------------------------------------- */
+           LINE譯亥・・医Μ繝・メ繝舌リ繝ｼ・・        ------------------------------------- */
         .line-board-bg {
             background-image: url('./line_board_girls_bg.png'); background-size: cover; background-position: center; border-radius: 20px;
             padding: 4rem 2rem; text-align: center; color: #ffffff;
-            /* 安っぽい太枠を廃止し、高級ガラスのような極細の光の反射エッジを適用 */
+            /* 螳峨▲縺ｽ縺・､ｪ譫繧貞ｻ・ｭ｢縺励・ｫ倡ｴ壹ぎ繝ｩ繧ｹ縺ｮ繧医≧縺ｪ讌ｵ邏ｰ縺ｮ蜈峨・蜿榊ｰ・お繝・ず繧帝←逕ｨ */
             border: 1px solid rgba(255, 255, 255, 0.15);
             border-top: 1px solid rgba(255, 255, 255, 0.4);
             border-bottom: 1px solid rgba(0, 0, 0, 0.6);
-            /* 深層のリアリティある影と、うっすらとした内部ハイライト（少しピンク寄り） */
+            /* 豺ｱ螻､縺ｮ繝ｪ繧｢繝ｪ繝・ぅ縺ゅｋ蠖ｱ縺ｨ縲√≧縺｣縺吶ｉ縺ｨ縺励◆蜀・Κ繝上う繝ｩ繧､繝茨ｼ亥ｰ代＠繝斐Φ繧ｯ蟇・ｊ・・*/
             box-shadow: 
                 0 25px 50px rgba(0,0,0,0.7), 
                 inset 0 2px 30px rgba(255,51,133,0.15);
             display: flex; flex-direction: column; align-items: center; justify-content: center; position: relative; overflow: hidden;
         }
-        /* 前面にグラデーションを敷くが、ゴージャスなステージが見えるよう透過度を薄く設定 */
+        /* 蜑埼擇縺ｫ繧ｰ繝ｩ繝・・繧ｷ繝ｧ繝ｳ繧呈聞縺上′縲√ざ繝ｼ繧ｸ繝｣繧ｹ縺ｪ繧ｹ繝・・繧ｸ縺瑚ｦ九∴繧九ｈ縺・城℃蠎ｦ繧定埋縺剰ｨｭ螳・*/
         .line-board-bg::before { 
             content: ''; position: absolute; top:0; left:0; width:100%; height:100%; 
             background: linear-gradient(135deg, rgba(8, 0, 20, 0.6) 0%, rgba(30, 0, 40, 0.4) 100%); z-index: 1; 
         }
-        /* さらに光の筋が走るプレミアム演出（ニュースと同じく） */
+        /* 縺輔ｉ縺ｫ蜈峨・遲九′襍ｰ繧九・繝ｬ繝溘い繝貍泌・・医ル繝･繝ｼ繧ｹ縺ｨ蜷後§縺擾ｼ・*/
         .line-board-bg::after {
             content: ''; position: absolute; top: 0; left: -100%; width: 50%; height: 100%;
             background: linear-gradient(90deg, transparent, rgba(255,255,255,0.1), transparent);
             transform: skewX(-25deg);
             animation: premium-shine 6s cubic-bezier(0.4, 0, 0.2, 1) infinite;
-            animation-delay: 3s; /* タイミングをずらす */
+            animation-delay: 3s; /* 繧ｿ繧､繝溘Φ繧ｰ繧偵★繧峨☆ */
             pointer-events: none; z-index: 2;
         }
         .board-title { 
-            font-family: 'M PLUS Rounded 1c', sans-serif; /* 全体と一様性を保つ丸ゴシック */
+            font-family: 'M PLUS Rounded 1c', sans-serif; /* 蜈ｨ菴薙→荳讒俶ｧ繧剃ｿ昴▽荳ｸ繧ｴ繧ｷ繝・け */
             font-size: 3.2rem; font-weight: 900; margin-bottom: 1.5rem; 
             background: linear-gradient(180deg, #ffffff 0%, #ffccdf 45%, #ff3385 100%);
             -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent;
             -webkit-text-stroke: 1.5px #ffffff;
-            /* 白枠の外側に、黒の疑似太枠＋立体影＋ネオン発光を多重がけ */
+            /* 逋ｽ譫縺ｮ螟門・縺ｫ縲・ｻ偵・逍台ｼｼ螟ｪ譫・狗ｫ倶ｽ灘ｽｱ・九ロ繧ｪ繝ｳ逋ｺ蜈峨ｒ螟夐㍾縺後￠ */
             filter: 
                 drop-shadow(0px 4px 0px #33001a) 
                 drop-shadow(2px 0px 0px #33001a) 
@@ -213,7 +212,7 @@
         }
 
         /* -------------------------------------
-           キャラクターセクション
+           繧ｭ繝｣繝ｩ繧ｯ繧ｿ繝ｼ繧ｻ繧ｯ繧ｷ繝ｧ繝ｳ
         ------------------------------------- */
         .characters-section { padding: 4rem 2rem 10rem; max-width: 1300px; margin: 0 auto; position: relative; z-index: 10; }
         .section-title.center { text-align: center; font-size: 4rem; color: var(--text-light); margin-bottom: 6rem; font-weight: 900; text-shadow: 0 0 25px var(--accent-color), 0 0 50px rgba(51,204,255,0.5); }
@@ -224,7 +223,7 @@
         .card:hover { transform: translateY(-15px); box-shadow: 0 30px 60px rgba(255,51,133,0.4), inset 0 0 0 3px var(--secondary-color); }
         .card:hover::before { opacity: 0.6; }
 
-        /* 画像コンテナとアスペクト比の修正 (サイズジャンプ防止) */
+        /* 逕ｻ蜒上さ繝ｳ繝・リ縺ｨ繧｢繧ｹ繝壹け繝域ｯ斐・菫ｮ豁｣ (繧ｵ繧､繧ｺ繧ｸ繝｣繝ｳ繝鈴亟豁｢) */
         .card-img-wrapper {
             width: 100%; height: 460px; margin-top: -160px; margin-bottom: 0.5rem;
             position: relative; filter: drop-shadow(0 20px 25px rgba(0,0,0,0.4)); z-index: 10; cursor: pointer;
@@ -232,7 +231,7 @@
         .card-img {
             position: absolute; bottom: 0; left: 50%; 
             transform: translateX(-50%) scale(1);
-            transform-origin: bottom center; /* 拡大時に足元位置を維持する */
+            transform-origin: bottom center; /* 諡｡螟ｧ譎ゅ↓雜ｳ蜈・ｽ咲ｽｮ繧堤ｶｭ謖√☆繧・*/
             width: 100%; height: 100%; object-fit: contain; object-position: bottom;
             transition: opacity 0.3s ease, transform 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
         }
@@ -250,7 +249,7 @@
         .profile-value { color: var(--text-dark); font-weight: 700; }
         .profile-desc { flex-grow: 1; font-size: 0.9rem; color: #444; background: rgba(255,255,255,0.9); padding: 1.2rem; border-radius: 15px; border-left: 5px solid var(--accent-color); line-height: 1.8; text-align: left; width: 100%; position: relative; z-index: 5; font-weight: 500; box-shadow: inset 0 0 10px rgba(0,0,0,0.05); }
 
-        /* キャラ紹介欄のLINEボットリンク */
+        /* 繧ｭ繝｣繝ｩ邏ｹ莉区ｬ・・LINE繝懊ャ繝医Μ繝ｳ繧ｯ */
         .line-bot-btn { margin-top: auto; padding-top: 1.5rem; width: 100%; text-align: center; position: relative; z-index: 6; }
         .line-bot-btn a { display: inline-flex; align-items: center; justify-content: center; gap: 8px; background: #fff; color: #00B900; padding: 0.5rem 1rem; border-radius: 50px; text-decoration: none; font-weight: 800; font-size: 1.05rem; white-space: nowrap; box-shadow: 0 8px 15px rgba(0,185,0,0.3); transition: all 0.3s ease; border: 2px solid #00B900; width: 100%; }
         .line-bot-btn a:hover { transform: translateY(-3px) scale(1.02); box-shadow: 0 12px 20px rgba(0,185,0,0.4); background: #00B900; color: #fff; }
@@ -281,16 +280,16 @@
     <section class="hero">
         <div class="hero-bg"></div>
         <div class="hero-overlay"></div>
-        <img src="./パッケージ/ロゴ背景透明.png" alt="煌 WORKS ロゴ" class="hero-logo">
+        <img src="./繝代ャ繧ｱ繝ｼ繧ｸ/繝ｭ繧ｴ閭梧勹騾乗・.png" alt="辣・WORKS 繝ｭ繧ｴ" class="hero-logo">
         <div class="scroll-down" onclick="document.getElementById('news').scrollIntoView({behavior: 'smooth'})">
             <i class="fa-solid fa-chevron-down"></i>
         </div>
     </section>
 
-    <!-- NEWS セクション -->
+    <!-- NEWS 繧ｻ繧ｯ繧ｷ繝ｧ繝ｳ -->
     <section id="news" class="news-section">
         <div class="news-logo-wrapper">
-            <img src="./煌きニュース.jpg" alt="KIRAMEKI NEWS" class="news-logo">
+            <img src="./辣後″繝九Η繝ｼ繧ｹ.jpg" alt="KIRAMEKI NEWS" class="news-logo">
         </div>
         <div class="news-container" style="width: 100%;">
             <article class="news-item">
@@ -298,17 +297,17 @@
                     <span class="news-date">2026.03.27</span>
                     <span class="news-category">INFO</span>
                 </div>
-                <!-- 2026年の記者会見画像へ変更 -->
-                <h3 class="news-title">「煌きTIMES」いよいよデビュー決定！会見で意気込みを語る</h3>
+                <!-- 2026蟷ｴ縺ｮ險倩・ｼ夊ｦ狗判蜒上∈螟画峩 -->
+                <h3 class="news-title">縲檎・縺控IMES縲阪＞繧医＞繧医ョ繝薙Η繝ｼ豎ｺ螳夲ｼ∽ｼ夊ｦ九〒諢乗ｰ苓ｾｼ縺ｿ繧定ｪ槭ｋ</h3>
                 <div class="news-content">
                     <div class="news-thumbnail">
-                        <img src="./debut_press_conference.png" alt="デビュー会見 2026">
+                        <img src="./debut_press_conference.png" alt="繝・ン繝･繝ｼ莨夊ｦ・2026">
                     </div>
                     <div class="news-text">
-                        <p>本日、煌 WORKSプロデュースの新アイドルユニット「煌きTIMES」のデビューが正式に発表されました！</p>
-                        <p>都内で行われたデビュー記者会見では、色とりどりの衣装を身にまとった6人のメンバーが登壇。多くの報道陣のフラッシュを浴びる中、リーダーをはじめ各メンバーがこれからの活動への熱い意気込みと、ファンへの感謝のメッセージを語りました。</p>
-                        <p>「昼は同じ職場で働く私たちですが、ステージでは全く違う輝きを皆さんにお届けしたいです。好きな時間を、ぜひいっしょに過ごしましょう！」と笑顔で語る姿が印象的でした。</p>
-                        <p>今後のライブスケジュールや楽曲リリース情報については、本サイトにて随時更新予定です。6人が作り出すこれからの「新しい時間の過ごし方」にぜひご注目ください！</p>
+                        <p>譛ｬ譌･縲∫・ WORKS繝励Ο繝・Η繝ｼ繧ｹ縺ｮ譁ｰ繧｢繧､繝峨Ν繝ｦ繝九ャ繝医檎・縺控IMES縲阪・繝・ン繝･繝ｼ縺梧ｭ｣蠑上↓逋ｺ陦ｨ縺輔ｌ縺ｾ縺励◆・・/p>
+                        <p>驛ｽ蜀・〒陦後ｏ繧後◆繝・ン繝･繝ｼ險倩・ｼ夊ｦ九〒縺ｯ縲∬牡縺ｨ繧翫←繧翫・陦｣陬・ｒ霄ｫ縺ｫ縺ｾ縺ｨ縺｣縺・莠ｺ縺ｮ繝｡繝ｳ繝舌・縺檎匳螢・ょ､壹￥縺ｮ蝣ｱ驕馴劵縺ｮ繝輔Λ繝・す繝･繧呈ｵｴ縺ｳ繧倶ｸｭ縲√Μ繝ｼ繝繝ｼ繧偵・縺倥ａ蜷・Γ繝ｳ繝舌・縺後％繧後°繧峨・豢ｻ蜍輔∈縺ｮ辭ｱ縺・э豌苓ｾｼ縺ｿ縺ｨ縲√ヵ繧｡繝ｳ縺ｸ縺ｮ諢溯ｬ昴・繝｡繝・そ繝ｼ繧ｸ繧定ｪ槭ｊ縺ｾ縺励◆縲・/p>
+                        <p>縲梧仂縺ｯ蜷後§閨ｷ蝣ｴ縺ｧ蜒阪￥遘√◆縺｡縺ｧ縺吶′縲√せ繝・・繧ｸ縺ｧ縺ｯ蜈ｨ縺城＆縺・ｼ昴″繧堤嚀縺輔ｓ縺ｫ縺雁ｱ翫￠縺励◆縺・〒縺吶ょ･ｽ縺阪↑譎る俣繧偵√●縺ｲ縺・▲縺励ｇ縺ｫ驕弱＃縺励∪縺励ｇ縺・ｼ√阪→隨鷹｡斐〒隱槭ｋ蟋ｿ縺悟魂雎｡逧・〒縺励◆縲・/p>
+                        <p>莉雁ｾ後・繝ｩ繧､繝悶せ繧ｱ繧ｸ繝･繝ｼ繝ｫ繧・･ｽ譖ｲ繝ｪ繝ｪ繝ｼ繧ｹ諠・ｱ縺ｫ縺､縺・※縺ｯ縲∵悽繧ｵ繧､繝医↓縺ｦ髫乗凾譖ｴ譁ｰ莠亥ｮ壹〒縺吶・莠ｺ縺御ｽ懊ｊ蜃ｺ縺吶％繧後°繧峨・縲梧眠縺励＞譎る俣縺ｮ驕弱＃縺玲婿縲阪↓縺懊・縺疲ｳｨ逶ｮ縺上□縺輔＞・・/p>
                     </div>
                 </div>
             </article>
@@ -321,196 +320,196 @@
             <div class="media-box">
                 <h3><i class="fa-solid fa-film"></i> OFFICIAL PV</h3>
                 <div class="video-wrapper">
-                    <video src="./パッケージ/Camera_switch_dancing_202603262241.mp4" controls autoplay muted loop playsinline></video>
+                    <video src="./繝代ャ繧ｱ繝ｼ繧ｸ/Camera_switch_dancing_202603262241.mp4" controls autoplay muted loop playsinline></video>
                 </div>
             </div>
 
             <div class="media-box">
-                <h3><i class="fa-solid fa-music"></i> 煌きパラドックス</h3>
-                <audio class="audio-player" src="./パッケージ/煌きパラドックス.mp3" controls controlsList="nodownload"></audio>
+                <h3><i class="fa-solid fa-music"></i> 辣後″繝代Λ繝峨ャ繧ｯ繧ｹ</h3>
+                <audio class="audio-player" src="./繝代ャ繧ｱ繝ｼ繧ｸ/辣後″繝代Λ繝峨ャ繧ｯ繧ｹ.mp3" controls controlsList="nodownload"></audio>
                 
                 <div class="lyrics-box">
                     <strong>[Intro]</strong><br><br>
                     <strong>[Verse]</strong><br>
-                    真夜中の銀河を掬って<br>指先に残る冷たい欠片<br>理由のない涙のゆらぎが<br>アスファルトに花の影を描く<br><br>
+                    逵溷､應ｸｭ縺ｮ驫豐ｳ繧呈汐縺｣縺ｦ<br>謖・・縺ｫ谿九ｋ蜀ｷ縺溘＞谺迚・br>逅・罰縺ｮ縺ｪ縺・ｶ吶・繧・ｉ縺弱′<br>繧｢繧ｹ繝輔ぃ繝ｫ繝医↓闃ｱ縺ｮ蠖ｱ繧呈緒縺・br><br>
                     <strong>[Verse]</strong><br>
-                    正しさはいつも残酷で<br>矛盾の海を泳ぐ魚たち<br>触れ合えば傷つく距離さえ<br>愛おしいと心が震えている<br><br>
+                    豁｣縺励＆縺ｯ縺・▽繧よｮ矩・縺ｧ<br>遏帷崟縺ｮ豬ｷ繧呈ｳｳ縺宣ｭ壹◆縺｡<br>隗ｦ繧悟粋縺医・蛯ｷ縺､縺剰ｷ晞屬縺輔∴<br>諢帙♀縺励＞縺ｨ蠢・′髴・∴縺ｦ縺・ｋ<br><br>
                     <strong>[Chorus]</strong><br>
-                    煌きパラドックス<br>輝くほどに深まる闇の色<br>手を伸ばせば逃げてゆく光を<br>この胸に刻みつけていたい<br>孤独という名の宝石を散りばめて<br>ふたりは別々の空を見上げる<br><br>
+                    辣後″繝代Λ繝峨ャ繧ｯ繧ｹ<br>霈昴￥縺ｻ縺ｩ縺ｫ豺ｱ縺ｾ繧矩裸縺ｮ濶ｲ<br>謇九ｒ莨ｸ縺ｰ縺帙・騾・￡縺ｦ繧・￥蜈峨ｒ<br>縺薙・閭ｸ縺ｫ蛻ｻ縺ｿ縺､縺代※縺・◆縺・br>蟄､迢ｬ縺ｨ縺・≧蜷阪・螳晉浹繧呈淵繧翫・繧√※<br>縺ｵ縺溘ｊ縺ｯ蛻･縲・・遨ｺ繧定ｦ倶ｸ翫￡繧・br><br>
                     <strong>[Verse]</strong><br>
-                    時計の針が逆さに進む<br>忘却の森で待ち合わせよう<br>言えなかった言葉の礫が<br>琥珀の中で眠り続けている<br><br>
+                    譎りｨ医・驥昴′騾・＆縺ｫ騾ｲ繧<br>蠢伜唆縺ｮ譽ｮ縺ｧ蠕・■蜷医ｏ縺帙ｈ縺・br>險縺医↑縺九▲縺溯ｨ闡峨・遉ｫ縺・br>逅･迴縺ｮ荳ｭ縺ｧ逵繧顔ｶ壹￠縺ｦ縺・ｋ<br><br>
                     <strong>[Verse]</strong><br>
-                    硝子の靴を脱ぎ捨てたなら<br>本当の足音に気づくはず<br>美しすぎる嘘を纏って<br>誰のためでもない夜を明かす<br><br>
+                    遑晏ｭ舌・髱ｴ繧定┳縺取昏縺ｦ縺溘↑繧・br>譛ｬ蠖薙・雜ｳ髻ｳ縺ｫ豌励▼縺上・縺・br>鄒弱＠縺吶℃繧句・繧堤ｺ上▲縺ｦ<br>隱ｰ縺ｮ縺溘ａ縺ｧ繧ゅ↑縺・､懊ｒ譏弱°縺・br><br>
                     <strong>[Chorus]</strong><br>
-                    煌きパラドックス<br>見つめるほどに霞む星の輪郭<br>壊れそうなほど確かな予感<br>その答えは風に溶けてゆく<br>哀しみという名の旋律を奏でて<br>未完成な夢の続きを紡ごう<br><br>
+                    辣後″繝代Λ繝峨ャ繧ｯ繧ｹ<br>隕九▽繧√ｋ縺ｻ縺ｩ縺ｫ髴槭・譏溘・霈ｪ驛ｭ<br>螢翫ｌ縺昴≧縺ｪ縺ｻ縺ｩ遒ｺ縺九↑莠域─<br>縺昴・遲斐∴縺ｯ鬚ｨ縺ｫ貅ｶ縺代※繧・￥<br>蜩縺励∩縺ｨ縺・≧蜷阪・譌句ｾ九ｒ螂上〒縺ｦ<br>譛ｪ螳梧・縺ｪ螟｢縺ｮ邯壹″繧堤ｴ｡縺斐≧<br><br>
                     <strong>[Chorus]</strong><br>
-                    煌きパラドックス<br>輝くほどに深まる闇の色<br>手を伸ばせば逃げてゆく光を<br>この胸に刻みつけていたい<br>孤独という名の宝石を散りばめて<br>ふたりは別々の空を見上げる<br><br>
+                    辣後″繝代Λ繝峨ャ繧ｯ繧ｹ<br>霈昴￥縺ｻ縺ｩ縺ｫ豺ｱ縺ｾ繧矩裸縺ｮ濶ｲ<br>謇九ｒ莨ｸ縺ｰ縺帙・騾・￡縺ｦ繧・￥蜈峨ｒ<br>縺薙・閭ｸ縺ｫ蛻ｻ縺ｿ縺､縺代※縺・◆縺・br>蟄､迢ｬ縺ｨ縺・≧蜷阪・螳晉浹繧呈淵繧翫・繧√※<br>縺ｵ縺溘ｊ縺ｯ蛻･縲・・遨ｺ繧定ｦ倶ｸ翫￡繧・br><br>
                     <strong>[Outro]</strong>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- ABOUT US セクション -->
+    <!-- ABOUT US 繧ｻ繧ｯ繧ｷ繝ｧ繝ｳ -->
     <section id="about" class="about-section">
         <div class="about-image">
-            <img src="./about_flyer.jpeg" alt="煌 TIMES ライブ感のあるチラシ">
+            <img src="./about_flyer.jpeg" alt="辣・TIMES 繝ｩ繧､繝匁─縺ｮ縺ゅｋ繝√Λ繧ｷ">
         </div>
         <div class="about-content">
-            <h2>ABOUT<br>煌 TIMES</h2>
-            <p>昼は同じ職場で働く6人。<br>仕事を終えたあと、自然と集まるのが「煌 TIMES」のメンバーたちです。</p>
-            <p>好きな時間を笑い合うそのひとときが、<br>そっと誰かを明るくし、明日への活力を生み出します。</p>
-            <p>個性豊かで魅力的な彼女たちが織りなす、<br>ポップで楽しい「好きな時間」を一緒にお楽しみください！</p>
-            <div class="about-highlight">～ 好きな時間を、いっしょに ～</div>
+            <h2>ABOUT<br>辣・TIMES</h2>
+            <p>譏ｼ縺ｯ蜷後§閨ｷ蝣ｴ縺ｧ蜒阪￥6莠ｺ縲・br>莉穂ｺ九ｒ邨ゅ∴縺溘≠縺ｨ縲∬・辟ｶ縺ｨ髮・∪繧九・縺後檎・ TIMES縲阪・繝｡繝ｳ繝舌・縺溘■縺ｧ縺吶・/p>
+            <p>螂ｽ縺阪↑譎る俣繧堤ｬ代＞蜷医≧縺昴・縺ｲ縺ｨ縺ｨ縺阪′縲・br>縺昴▲縺ｨ隱ｰ縺九ｒ譏弱ｋ縺上＠縲∵・譌･縺ｸ縺ｮ豢ｻ蜉帙ｒ逕溘∩蜃ｺ縺励∪縺吶・/p>
+            <p>蛟区ｧ雎翫°縺ｧ鬲・鴨逧・↑蠖ｼ螂ｳ縺溘■縺檎ｹ斐ｊ縺ｪ縺吶・br>繝昴ャ繝励〒讌ｽ縺励＞縲悟･ｽ縺阪↑譎る俣縲阪ｒ荳邱偵↓縺頑･ｽ縺励∩縺上□縺輔＞・・/p>
+            <div class="about-highlight">・・螂ｽ縺阪↑譎る俣繧偵√＞縺｣縺励ｇ縺ｫ ・・/div>
         </div>
     </section>
 
-    <!-- 新設：リッチなLINE案内板セクション -->
+    <!-- 譁ｰ險ｭ・壹Μ繝・メ縺ｪLINE譯亥・譚ｿ繧ｻ繧ｯ繧ｷ繝ｧ繝ｳ -->
     <section class="line-board-section">
         <div class="line-board-bg">
             <i class="fa-brands fa-line line-board-icon"></i>
             <i class="fa-brands fa-line line-board-icon-left"></i>
-            <h2 class="board-title">まったく新しい推し活の形！</h2>
-            <h3 class="board-subtitle">LINEボットで推しキャラと繋がる！</h3>
-            <p class="board-subtext">いっぱい会話してね❤</p>
+            <h2 class="board-title">縺ｾ縺｣縺溘￥譁ｰ縺励＞謗ｨ縺玲ｴｻ縺ｮ蠖｢・・/h2>
+            <h3 class="board-subtitle">LINE繝懊ャ繝医〒謗ｨ縺励く繝｣繝ｩ縺ｨ郢九′繧具ｼ・/h3>
+            <p class="board-subtext">縺・▲縺ｱ縺・ｼ夊ｩｱ縺励※縺ｭ笶､</p>
         </div>
     </section>
 
-    <!-- キャラクターセクション -->
+    <!-- 繧ｭ繝｣繝ｩ繧ｯ繧ｿ繝ｼ繧ｻ繧ｯ繧ｷ繝ｧ繝ｳ -->
     <section class="characters-section">
         <h2 class="section-title center">CHARACTER PROFILE</h2>
         <div class="grid">
             
             <div class="card">
                 <div class="card-img-wrapper" onclick="toggleCostume('marin')">
-                    <img src="./パッケージ/乙姫　マリン.png" alt="乙姫マリン" class="card-img" id="img-marin" />
+                    <img src="./繝代ャ繧ｱ繝ｼ繧ｸ/荵吝ｧｫ縲繝槭Μ繝ｳ.png" alt="荵吝ｧｫ繝槭Μ繝ｳ" class="card-img" id="img-marin" />
                 </div>
                 <div class="card-header">
-                    <h3 class="card-name">乙姫 マリン</h3>
-                    <div class="card-furigana">おとひめ まりん</div>
+                    <h3 class="card-name">荵吝ｧｫ 繝槭Μ繝ｳ</h3>
+                    <div class="card-furigana">縺翫→縺ｲ繧・縺ｾ繧翫ｓ</div>
                 </div>
-                <div class="catchphrase">「それ、尊い…！」</div>
+                <div class="catchphrase">縲後◎繧後∝ｰ翫＞窶ｦ・√・/div>
                 <ul class="profile-list">
-                    <li><span class="profile-label">年齢</span><span class="profile-value">21歳</span></li>
-                    <li><span class="profile-label">推しスポット</span><span class="profile-value">大須観音</span></li>
-                    <li><span class="profile-label">特技</span><span class="profile-value">水族館めぐり</span></li>
+                    <li><span class="profile-label">蟷ｴ鮨｢</span><span class="profile-value">21豁ｳ</span></li>
+                    <li><span class="profile-label">謗ｨ縺励せ繝昴ャ繝・/span><span class="profile-value">螟ｧ鬆郁ｦｳ髻ｳ</span></li>
+                    <li><span class="profile-label">迚ｹ謚</span><span class="profile-value">豌ｴ譌城､ｨ繧√＄繧・/span></li>
                 </ul>
-                <div class="profile-desc">清楚で綺麗系の外見を持つが、実はアニメやゲームに目がない典型的オタク。</div>
+                <div class="profile-desc">貂・･壹〒邯ｺ鮗礼ｳｻ縺ｮ螟冶ｦ九ｒ謖√▽縺後∝ｮ溘・繧｢繝九Γ繧・ご繝ｼ繝縺ｫ逶ｮ縺後↑縺・・蝙狗噪繧ｪ繧ｿ繧ｯ縲・/div>
                 <div class="line-bot-btn">
                     <a href="#">
-                        <img src="./パッケージ/marin_chibi.png" alt="マリンちび">
-                        <span>マリンとLINEで話す♪</span>
+                        <img src="./繝代ャ繧ｱ繝ｼ繧ｸ/marin_chibi.png" alt="繝槭Μ繝ｳ縺｡縺ｳ">
+                        <span>繝槭Μ繝ｳ縺ｨLINE縺ｧ隧ｱ縺吮飭</span>
                     </a>
                 </div>
             </div>
 
             <div class="card">
                 <div class="card-img-wrapper" onclick="toggleCostume('kanon')">
-                    <img src="./パッケージ/大須　かのん（神音）.png" alt="大須かのん" class="card-img" id="img-kanon" />
+                    <img src="./繝代ャ繧ｱ繝ｼ繧ｸ/螟ｧ鬆医縺九・繧難ｼ育･樣浹・・png" alt="螟ｧ鬆医°縺ｮ繧・ class="card-img" id="img-kanon" />
                 </div>
                 <div class="card-header">
-                    <h3 class="card-name">大須 かのん</h3>
-                    <div class="card-furigana">おおす かのん（神音）</div>
+                    <h3 class="card-name">螟ｧ鬆・縺九・繧・/h3>
+                    <div class="card-furigana">縺翫♀縺・縺九・繧難ｼ育･樣浹・・/div>
                 </div>
-                <div class="catchphrase">「それ、尊い…！」</div>
+                <div class="catchphrase">縲後◎繧後∝ｰ翫＞窶ｦ・√・/div>
                 <ul class="profile-list">
-                    <li><span class="profile-label">年齢</span><span class="profile-value">21歳</span></li>
-                    <li><span class="profile-label">推しスポット</span><span class="profile-value">大須観音</span></li>
-                    <li><span class="profile-label">特技</span><span class="profile-value">味噌カツ巡り</span></li>
+                    <li><span class="profile-label">蟷ｴ鮨｢</span><span class="profile-value">21豁ｳ</span></li>
+                    <li><span class="profile-label">謗ｨ縺励せ繝昴ャ繝・/span><span class="profile-value">螟ｧ鬆郁ｦｳ髻ｳ</span></li>
+                    <li><span class="profile-label">迚ｹ謚</span><span class="profile-value">蜻ｳ蝎後き繝・ｷ｡繧・/span></li>
                 </ul>
-                <div class="profile-desc">優しく穏やかな印象を与えるお姉さん的存在。包容力がある。</div>
+                <div class="profile-desc">蜆ｪ縺励￥遨上ｄ縺九↑蜊ｰ雎｡繧剃ｸ弱∴繧九♀蟋峨＆繧鍋噪蟄伜惠縲ょ桁螳ｹ蜉帙′縺ゅｋ縲・/div>
                 <div class="line-bot-btn">
                     <a href="#">
-                        <img src="./パッケージ/kanon_chibi.png" alt="かのんちび">
-                        <span>かのんとLINEで話す♪</span>
+                        <img src="./繝代ャ繧ｱ繝ｼ繧ｸ/kanon_chibi.png" alt="縺九・繧薙■縺ｳ">
+                        <span>縺九・繧薙→LINE縺ｧ隧ｱ縺吮飭</span>
                     </a>
                 </div>
             </div>
 
             <div class="card">
                 <div class="card-img-wrapper" onclick="toggleCostume('kirara')">
-                    <img src="./パッケージ/金鯱　きらら.png" alt="金鯱きらら" class="card-img" id="img-kirara" />
+                    <img src="./繝代ャ繧ｱ繝ｼ繧ｸ/驥鷹ｯｱ縲縺阪ｉ繧・png" alt="驥鷹ｯｱ縺阪ｉ繧・ class="card-img" id="img-kirara" />
                 </div>
                 <div class="card-header">
-                    <h3 class="card-name">金鯱 きらら</h3>
-                    <div class="card-furigana">きんしゃち きらら</div>
+                    <h3 class="card-name">驥鷹ｯｱ 縺阪ｉ繧・/h3>
+                    <div class="card-furigana">縺阪ｓ縺励ｃ縺｡ 縺阪ｉ繧・/div>
                 </div>
-                <div class="catchphrase">「しゃちほこアピール！」</div>
+                <div class="catchphrase">縲後＠繧・■縺ｻ縺薙い繝斐・繝ｫ・√・/div>
                 <ul class="profile-list">
-                    <li><span class="profile-label">年齢</span><span class="profile-value">21歳</span></li>
-                    <li><span class="profile-label">カラー</span><span class="profile-value">イエロー</span></li>
+                    <li><span class="profile-label">蟷ｴ鮨｢</span><span class="profile-value">21豁ｳ</span></li>
+                    <li><span class="profile-label">繧ｫ繝ｩ繝ｼ</span><span class="profile-value">繧､繧ｨ繝ｭ繝ｼ</span></li>
                 </ul>
-                <div class="profile-desc">元気で明るく、しゃちほこのようにいつでも輝いているムードメーカー。</div>
+                <div class="profile-desc">蜈・ｰ励〒譏弱ｋ縺上√＠繧・■縺ｻ縺薙・繧医≧縺ｫ縺・▽縺ｧ繧りｼ昴＞縺ｦ縺・ｋ繝繝ｼ繝峨Γ繝ｼ繧ｫ繝ｼ縲・/div>
                 <div class="line-bot-btn">
                     <a href="#">
-                        <img src="./パッケージ/kirara_chibi.png" alt="きららちび">
-                        <span>きららとLINEで話す♪</span>
+                        <img src="./繝代ャ繧ｱ繝ｼ繧ｸ/kirara_chibi.png" alt="縺阪ｉ繧峨■縺ｳ">
+                        <span>縺阪ｉ繧峨→LINE縺ｧ隧ｱ縺吮飭</span>
                     </a>
                 </div>
             </div>
 
             <div class="card">
                 <div class="card-img-wrapper" onclick="toggleCostume('aoi')">
-                    <img src="./パッケージ/徳川　あおい（葵）.png" alt="徳川あおい" class="card-img" id="img-aoi" />
+                    <img src="./繝代ャ繧ｱ繝ｼ繧ｸ/蠕ｳ蟾昴縺ゅ♀縺・ｼ郁揃・・png" alt="蠕ｳ蟾昴≠縺翫＞" class="card-img" id="img-aoi" />
                 </div>
                 <div class="card-header">
-                    <h3 class="card-name">徳川 あおい</h3>
-                    <div class="card-furigana">とくがわ あおい（葵）</div>
+                    <h3 class="card-name">蠕ｳ蟾・縺ゅ♀縺・/h3>
+                    <div class="card-furigana">縺ｨ縺上′繧・縺ゅ♀縺・ｼ郁揃・・/div>
                 </div>
-                <div class="catchphrase">「あんかけスパ、全力で！」</div>
+                <div class="catchphrase">縲後≠繧薙°縺代せ繝代∝・蜉帙〒・√・/div>
                 <ul class="profile-list">
-                    <li><span class="profile-label">年齢</span><span class="profile-value">19歳</span></li>
-                    <li><span class="profile-label">推しスポット</span><span class="profile-value">徳川園</span></li>
+                    <li><span class="profile-label">蟷ｴ鮨｢</span><span class="profile-value">19豁ｳ</span></li>
+                    <li><span class="profile-label">謗ｨ縺励せ繝昴ャ繝・/span><span class="profile-value">蠕ｳ蟾晏恍</span></li>
                 </ul>
-                <div class="profile-desc">元気いっぱいの末っ子タイプ。自由奔放ながら実は努力家。</div>
+                <div class="profile-desc">蜈・ｰ励＞縺｣縺ｱ縺・・譛ｫ縺｣蟄舌ち繧､繝励り・逕ｱ螂疲叛縺ｪ縺後ｉ螳溘・蜉ｪ蜉帛ｮｶ縲・/div>
                 <div class="line-bot-btn">
                     <a href="#">
-                        <img src="./パッケージ/aoi_chibi.png" alt="あおいちび">
-                        <span>あおいとLINEで話す♪</span>
+                        <img src="./繝代ャ繧ｱ繝ｼ繧ｸ/aoi_chibi.png" alt="縺ゅ♀縺・■縺ｳ">
+                        <span>縺ゅ♀縺・→LINE縺ｧ隧ｱ縺吮飭</span>
                     </a>
                 </div>
             </div>
 
             <div class="card">
                 <div class="card-img-wrapper" onclick="toggleCostume('sakura')">
-                    <img src="./パッケージ/東山　さくら（桜）.png" alt="東山さくら" class="card-img" id="img-sakura" />
+                    <img src="./繝代ャ繧ｱ繝ｼ繧ｸ/譚ｱ螻ｱ縲縺輔￥繧会ｼ域｡懶ｼ・png" alt="譚ｱ螻ｱ縺輔￥繧・ class="card-img" id="img-sakura" />
                 </div>
                 <div class="card-header">
-                    <h3 class="card-name">東山 さくら</h3>
-                    <div class="card-furigana">ひがしやま さくら（桜）</div>
+                    <h3 class="card-name">譚ｱ螻ｱ 縺輔￥繧・/h3>
+                    <div class="card-furigana">縺ｲ縺後＠繧・∪ 縺輔￥繧会ｼ域｡懶ｼ・/div>
                 </div>
-                <div class="catchphrase">「動物園に行こうよ！」</div>
+                <div class="catchphrase">縲悟虚迚ｩ蝨偵↓陦後％縺・ｈ・√・/div>
                 <ul class="profile-list">
-                    <li><span class="profile-label">年齢</span><span class="profile-value">19歳</span></li>
-                    <li><span class="profile-label">推しスポット</span><span class="profile-value">東山動植物園</span></li>
+                    <li><span class="profile-label">蟷ｴ鮨｢</span><span class="profile-value">19豁ｳ</span></li>
+                    <li><span class="profile-label">謗ｨ縺励せ繝昴ャ繝・/span><span class="profile-value">譚ｱ螻ｱ蜍墓､咲黄蝨・/span></li>
                 </ul>
-                <div class="profile-desc">チーム最年少の甘えん坊。動物が好きで心優しい性格。</div>
+                <div class="profile-desc">繝√・繝譛蟷ｴ蟆代・逕倥∴繧灘搖縲ょ虚迚ｩ縺悟･ｽ縺阪〒蠢・━縺励＞諤ｧ譬ｼ縲・/div>
                 <div class="line-bot-btn">
                     <a href="#">
-                        <img src="./パッケージ/sakura_chibi.png" alt="さくらちび">
-                        <span>さくらとLINEで話す♪</span>
+                        <img src="./繝代ャ繧ｱ繝ｼ繧ｸ/sakura_chibi.png" alt="縺輔￥繧峨■縺ｳ">
+                        <span>縺輔￥繧峨→LINE縺ｧ隧ｱ縺吮飭</span>
                     </a>
                 </div>
             </div>
 
             <div class="card">
                 <div class="card-img-wrapper" onclick="toggleCostume('mikoto')">
-                    <img src="./パッケージ/神宮寺　みこと（美琴）.png" alt="神宮寺みこと" class="card-img" id="img-mikoto" />
+                    <img src="./繝代ャ繧ｱ繝ｼ繧ｸ/逾槫ｮｮ蟇ｺ縲縺ｿ縺薙→・育ｾ守清・・png" alt="逾槫ｮｮ蟇ｺ縺ｿ縺薙→" class="card-img" id="img-mikoto" />
                 </div>
                 <div class="card-header">
-                    <h3 class="card-name">神宮寺 みこと</h3>
-                    <div class="card-furigana">じんぐうじ みこと（美琴）</div>
+                    <h3 class="card-name">逾槫ｮｮ蟇ｺ 縺ｿ縺薙→</h3>
+                    <div class="card-furigana">縺倥ｓ縺舌≧縺・縺ｿ縺薙→・育ｾ守清・・/div>
                 </div>
-                <div class="catchphrase">「和カフェで一休みです♪」</div>
+                <div class="catchphrase">縲悟柱繧ｫ繝輔ぉ縺ｧ荳莨代∩縺ｧ縺吮飭縲・/div>
                 <ul class="profile-list">
-                    <li><span class="profile-label">年齢</span><span class="profile-value">19歳</span></li>
-                    <li><span class="profile-label">推しグルメ</span><span class="profile-value">小倉トースト</span></li>
+                    <li><span class="profile-label">蟷ｴ鮨｢</span><span class="profile-value">19豁ｳ</span></li>
+                    <li><span class="profile-label">謗ｨ縺励げ繝ｫ繝｡</span><span class="profile-value">蟆丞峨ヨ繝ｼ繧ｹ繝・/span></li>
                 </ul>
-                <div class="profile-desc">和カフェで抹茶を楽しむのが定番。初対面でもすぐに打ち解ける親しみやすさが魅力。</div>
+                <div class="profile-desc">蜥後き繝輔ぉ縺ｧ謚ｹ闌ｶ繧呈･ｽ縺励・縺ｮ縺悟ｮ夂分縲ょ・蟇ｾ髱｢縺ｧ繧ゅ☆縺舌↓謇薙■隗｣縺代ｋ隕ｪ縺励∩繧・☆縺輔′鬲・鴨縲・/div>
                 <div class="line-bot-btn">
                     <a href="#">
-                        <img src="./パッケージ/mikoto_chibi.png" alt="みことちび">
-                        <span>みこととLINEで話す♪</span>
+                        <img src="./繝代ャ繧ｱ繝ｼ繧ｸ/mikoto_chibi.png" alt="縺ｿ縺薙→縺｡縺ｳ">
+                        <span>縺ｿ縺薙→縺ｨLINE縺ｧ隧ｱ縺吮飭</span>
                     </a>
                 </div>
             </div>
@@ -519,23 +518,22 @@
     </section>
 
     <footer>
-        <img src="./パッケージ/ロゴ背景透明.png" alt="煌 WORKS ロゴ" class="footer-logo">
-        <p>&copy; 2026 煌 TIMES / サンライト All Rights Reserved.</p>
+        <img src="./繝代ャ繧ｱ繝ｼ繧ｸ/繝ｭ繧ｴ閭梧勹騾乗・.png" alt="辣・WORKS 繝ｭ繧ｴ" class="footer-logo">
+        <p>&copy; 2026 辣・TIMES / 繧ｵ繝ｳ繝ｩ繧､繝・All Rights Reserved.</p>
     </footer>
 
-    <!-- インタラクション用スクリプト -->
+    <!-- 繧､繝ｳ繧ｿ繝ｩ繧ｯ繧ｷ繝ｧ繝ｳ逕ｨ繧ｹ繧ｯ繝ｪ繝励ヨ -->
     <script>
-        // 衣装データの定義と、画像内の余白違いを相殺するための倍率(scale)設定
-        const costumeData = {
-            marin: { idol: './パッケージ/乙姫　マリン.png', casual: './パッケージ/marin_casual.png', current: 'idol', scale: 1.45 },
-            kanon: { idol: './パッケージ/大須　かのん（神音）.png', casual: './パッケージ/kanon_casual.png', current: 'idol', scale: 1.4 },
-            kirara: { idol: './パッケージ/金鯱　きらら.png', casual: './パッケージ/kirara_casual.png', current: 'idol', scale: 1.4 },
-            aoi: { idol: './パッケージ/徳川　あおい（葵）.png', casual: './パッケージ/aoi_casual.png', current: 'idol', scale: 1.35 },
-            sakura: { idol: './パッケージ/東山　さくら（桜）.png', casual: './パッケージ/sakura_casual.png', current: 'idol', scale: 1.65 },
-            mikoto: { idol: './パッケージ/神宮寺　みこと（美琴）.png', casual: './パッケージ/mikoto_casual.png', current: 'idol', scale: 1.45 }
+        // 陦｣陬・ョ繝ｼ繧ｿ縺ｮ螳夂ｾｩ縺ｨ縲∫判蜒丞・縺ｮ菴咏區驕輔＞繧堤嶌谿ｺ縺吶ｋ縺溘ａ縺ｮ蛟咲紫(scale)險ｭ螳・        const costumeData = {
+            marin: { idol: './繝代ャ繧ｱ繝ｼ繧ｸ/荵吝ｧｫ縲繝槭Μ繝ｳ.png', casual: './繝代ャ繧ｱ繝ｼ繧ｸ/marin_casual.png', current: 'idol', scale: 1.45 },
+            kanon: { idol: './繝代ャ繧ｱ繝ｼ繧ｸ/螟ｧ鬆医縺九・繧難ｼ育･樣浹・・png', casual: './繝代ャ繧ｱ繝ｼ繧ｸ/kanon_casual.png', current: 'idol', scale: 1.4 },
+            kirara: { idol: './繝代ャ繧ｱ繝ｼ繧ｸ/驥鷹ｯｱ縲縺阪ｉ繧・png', casual: './繝代ャ繧ｱ繝ｼ繧ｸ/kirara_casual.png', current: 'idol', scale: 1.4 },
+            aoi: { idol: './繝代ャ繧ｱ繝ｼ繧ｸ/蠕ｳ蟾昴縺ゅ♀縺・ｼ郁揃・・png', casual: './繝代ャ繧ｱ繝ｼ繧ｸ/aoi_casual.png', current: 'idol', scale: 1.35 },
+            sakura: { idol: './繝代ャ繧ｱ繝ｼ繧ｸ/譚ｱ螻ｱ縲縺輔￥繧会ｼ域｡懶ｼ・png', casual: './繝代ャ繧ｱ繝ｼ繧ｸ/sakura_casual.png', current: 'idol', scale: 1.65 },
+            mikoto: { idol: './繝代ャ繧ｱ繝ｼ繧ｸ/逾槫ｮｮ蟇ｺ縲縺ｿ縺薙→・育ｾ守清・・png', casual: './繝代ャ繧ｱ繝ｼ繧ｸ/mikoto_casual.png', current: 'idol', scale: 1.45 }
         };
 
-        // 衣装フリップ処理 (クリックでアイドル⇔私服トグル。高さ維持とスケール補正)
+        // 陦｣陬・ヵ繝ｪ繝・・蜃ｦ逅・(繧ｯ繝ｪ繝・け縺ｧ繧｢繧､繝峨Ν竍皮ｧ∵恪繝医げ繝ｫ縲るｫ倥＆邯ｭ謖√→繧ｹ繧ｱ繝ｼ繝ｫ陬懈ｭ｣)
         function toggleCostume(charId) {
             const data = costumeData[charId];
             data.current = data.current === 'idol' ? 'casual' : 'idol';
@@ -545,7 +543,7 @@
             
             setTimeout(() => {
                 imgElement.src = data[data.current];
-                // 私服表示時のみ専用のスケール(倍率)を当てて大きさを揃える
+                // 遘∵恪陦ｨ遉ｺ譎ゅ・縺ｿ蟆ら畑縺ｮ繧ｹ繧ｱ繝ｼ繝ｫ(蛟咲紫)繧貞ｽ薙※縺ｦ螟ｧ縺阪＆繧呈純縺医ｋ
                 if(data.current === 'casual') {
                     imgElement.style.transform = `translateX(-50%) scale(${data.scale})`;
                 } else {
@@ -595,3 +593,4 @@
     </script>
 </body>
 </html>
+
